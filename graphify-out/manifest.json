@@ -1,0 +1,572 @@
+{
+  ".claude/settings.local.json": {
+    "mtime": 1783085474.059594,
+    "ast_hash": "df01dc748b2d4b7d42cc88530eda3068",
+    "semantic_hash": "df01dc748b2d4b7d42cc88530eda3068"
+  },
+  "0_Home.md": {
+    "mtime": 1783085141.2741861,
+    "ast_hash": "3302bbb9fcd0b617d8c0636fc5822bf8",
+    "semantic_hash": "3302bbb9fcd0b617d8c0636fc5822bf8"
+  },
+  "1_Core_Concepts/Bayesian Networks.md": {
+    "mtime": 1783085154.7952237,
+    "ast_hash": "b6abf0f7eb2f8319d3e7ee135418180d",
+    "semantic_hash": "b6abf0f7eb2f8319d3e7ee135418180d"
+  },
+  "1_Core_Concepts/Cognitive Preservation.md": {
+    "mtime": 1783085208.0059252,
+    "ast_hash": "3b36a093f41eb70257018ec7d84607c1",
+    "semantic_hash": "3b36a093f41eb70257018ec7d84607c1"
+  },
+  "1_Core_Concepts/Invariant-Based Maturity Model (IB2M).md": {
+    "mtime": 1783085174.1709206,
+    "ast_hash": "ef98b6194c1243f911f881ee186954a0",
+    "semantic_hash": "ef98b6194c1243f911f881ee186954a0"
+  },
+  "1_Core_Concepts/Kraljic Matrix.md": {
+    "mtime": 1783085186.9373083,
+    "ast_hash": "cf9ab2cc1ce35be605904f081bec38e2",
+    "semantic_hash": "cf9ab2cc1ce35be605904f081bec38e2"
+  },
+  "1_Core_Concepts/Multi-Agent Orchestration Principles.md": {
+    "mtime": 1783085202.1205642,
+    "ast_hash": "6fbe829b62b31f80e8ae8605600d714b",
+    "semantic_hash": "6fbe829b62b31f80e8ae8605600d714b"
+  },
+  "1_Core_Concepts/Organizational Ambidexterity and Agilification.md": {
+    "mtime": 1783085180.3473542,
+    "ast_hash": "00ef84cb89ccd9a6f424e30013c38b16",
+    "semantic_hash": "00ef84cb89ccd9a6f424e30013c38b16"
+  },
+  "1_Core_Concepts/Small AI vs Big AI.md": {
+    "mtime": 1783085166.9249718,
+    "ast_hash": "6f9dafc22a3bea4b5f22593de50a324e",
+    "semantic_hash": "6f9dafc22a3bea4b5f22593de50a324e"
+  },
+  "1_Core_Concepts/Synthetic Nodes.md": {
+    "mtime": 1783085160.8287325,
+    "ast_hash": "9939224275cb381d8f02184c03e0c8ed",
+    "semantic_hash": "9939224275cb381d8f02184c03e0c8ed"
+  },
+  "1_Core_Concepts/Volatility Decay.md": {
+    "mtime": 1783085194.4559531,
+    "ast_hash": "2196d18f0069408e7b7be0353e965dc3",
+    "semantic_hash": "2196d18f0069408e7b7be0353e965dc3"
+  },
+  "2_Past_Research/Bayesian Cost Overrun Prediction.md": {
+    "mtime": 1783085233.8748531,
+    "ast_hash": "2e49be9a65c5a3ca0fdba6de5cddc4f7",
+    "semantic_hash": "2e49be9a65c5a3ca0fdba6de5cddc4f7"
+  },
+  "2_Past_Research/Green Procurement Kraljic Study.md": {
+    "mtime": 1783085239.5246577,
+    "ast_hash": "7171595273451efa30e9da6dae7ec5ef",
+    "semantic_hash": "7171595273451efa30e9da6dae7ec5ef"
+  },
+  "2_Past_Research/Leveraged ETF Research.md": {
+    "mtime": 1783085253.2414048,
+    "ast_hash": "e974e6328cebdcc91585e6ca5e22e662",
+    "semantic_hash": "e974e6328cebdcc91585e6ca5e22e662"
+  },
+  "2_Past_Research/Multi-Agent Content System (agente-contenido).md": {
+    "mtime": 1783085259.611754,
+    "ast_hash": "e36bb319be7795e0a3629ede002e0d52",
+    "semantic_hash": "e36bb319be7795e0a3629ede002e0d52"
+  },
+  "2_Past_Research/PhD Thesis - PMMM and Causal Prediction.md": {
+    "mtime": 1783085225.578746,
+    "ast_hash": "111714ef42b981ec126a812a1d6942bf",
+    "semantic_hash": "111714ef42b981ec126a812a1d6942bf"
+  },
+  "2_Past_Research/Traditional to Agile Transition Research.md": {
+    "mtime": 1783085246.1747198,
+    "ast_hash": "8980803bd5fb0cf9b3bdac0627649331",
+    "semantic_hash": "8980803bd5fb0cf9b3bdac0627649331"
+  },
+  "3_AI_Modernization_Hypotheses/Hypothesis - AI-Augmented Investing Simulator.md": {
+    "mtime": 1783085320.5373125,
+    "ast_hash": "ebc2ca43af1d063ed8d8e8cb6870d4a3",
+    "semantic_hash": "ebc2ca43af1d063ed8d8e8cb6870d4a3"
+  },
+  "3_AI_Modernization_Hypotheses/Hypothesis - Agentic Project Management.md": {
+    "mtime": 1783085302.4580398,
+    "ast_hash": "aecaa2780fbc666505a95fce71e624e7",
+    "semantic_hash": "aecaa2780fbc666505a95fce71e624e7"
+  },
+  "3_AI_Modernization_Hypotheses/Hypothesis - Bayesian Networks plus LLMs.md": {
+    "mtime": 1783085284.1108363,
+    "ast_hash": "e4b79a6ae01b933f51510711c31b327b",
+    "semantic_hash": "e4b79a6ae01b933f51510711c31b327b"
+  },
+  "3_AI_Modernization_Hypotheses/Hypothesis - Dynamic Supply Chain Resilience.md": {
+    "mtime": 1783085338.6455376,
+    "ast_hash": "0ffe111d13d3a35db57018b362fd7a53",
+    "semantic_hash": "0ffe111d13d3a35db57018b362fd7a53"
+  },
+  "4_System_Architectures/Architecture - Agentic PM Control Tower.md": {
+    "mtime": 1783085375.970794,
+    "ast_hash": "8bd29fa636ea2a86ce52b5cf3f4643db",
+    "semantic_hash": "8bd29fa636ea2a86ce52b5cf3f4643db"
+  },
+  "4_System_Architectures/Architecture - Dynamic Knowledge Graph Layer.md": {
+    "mtime": 1783085400.5185106,
+    "ast_hash": "2d7e66db82bac15bec0de5e86c287018",
+    "semantic_hash": "2d7e66db82bac15bec0de5e86c287018"
+  },
+  "4_System_Architectures/Architecture - Investing Simulation Lab.md": {
+    "mtime": 1783085389.8090775,
+    "ast_hash": "60fc92cf841bdc08fb1228be1518c9bf",
+    "semantic_hash": "60fc92cf841bdc08fb1228be1518c9bf"
+  },
+  "4_System_Architectures/Architecture - Neuro-Symbolic Causal Engine.md": {
+    "mtime": 1783085360.8381114,
+    "ast_hash": "fc0cc844c760fc4deb5ac31aed9e803d",
+    "semantic_hash": "fc0cc844c760fc4deb5ac31aed9e803d"
+  },
+  "5_Actionable_Projects/Project 1 - LLM-Augmented Bayesian Risk Copilot.md": {
+    "mtime": 1783085422.785128,
+    "ast_hash": "975206ce8d5e691e0258f005a97581d2",
+    "semantic_hash": "975206ce8d5e691e0258f005a97581d2"
+  },
+  "5_Actionable_Projects/Project 2 - Agentic PM Control Tower MVP.md": {
+    "mtime": 1783085437.4745216,
+    "ast_hash": "10617ca179af05086da8b00ad7c3c9e3",
+    "semantic_hash": "10617ca179af05086da8b00ad7c3c9e3"
+  },
+  "5_Actionable_Projects/Project 3 - Leveraged ETF AI Simulator.md": {
+    "mtime": 1783085451.5244083,
+    "ast_hash": "a9050788caab10392a08f8c20f26302d",
+    "semantic_hash": "a9050788caab10392a08f8c20f26302d"
+  },
+  "source_materials/Felipe Sanchez Garzon Content main.md": {
+    "mtime": 1783084463.0582893,
+    "ast_hash": "2cda2873c3f372f0e218629a2b8441eb",
+    "semantic_hash": "2cda2873c3f372f0e218629a2b8441eb"
+  },
+  "source_materials/Foundation Compendium_ Navigating the Shift from Traditional to Agile Project Management.md": {
+    "mtime": 1783084967.7403994,
+    "ast_hash": "29056eeb9c7d28832f123d4b2fcd66f2",
+    "semantic_hash": "29056eeb9c7d28832f123d4b2fcd66f2"
+  },
+  "source_materials/Intellectual Architecture and System Optimization_ The Work of Felipe Sanchez Garzon.md": {
+    "mtime": 1783084392.0886238,
+    "ast_hash": "43c47c5e90b5725cfb2fdc76815cc942",
+    "semantic_hash": "43c47c5e90b5725cfb2fdc76815cc942"
+  },
+  "source_materials/Notas personales/Ai ideas.txt": {
+    "mtime": 1782913305.4651017,
+    "ast_hash": "270c0cf6897b0e91c5fc8a50ad03b023",
+    "semantic_hash": "270c0cf6897b0e91c5fc8a50ad03b023"
+  },
+  "source_materials/Notas personales/France expat money gamification.txt": {
+    "mtime": 1782913305.320892,
+    "ast_hash": "9626c75499933179d6f704c6f54945d1",
+    "semantic_hash": "9626c75499933179d6f704c6f54945d1"
+  },
+  "source_materials/Notas personales/Meditaciones para entrenar a mi mente humana y mi .txt": {
+    "mtime": 1782913305.4788094,
+    "ast_hash": "a4a3333c40d01287099cea7b3f59febf",
+    "semantic_hash": "a4a3333c40d01287099cea7b3f59febf"
+  },
+  "source_materials/Notas personales/YouTube- Stoic AI channel.txt": {
+    "mtime": 1782913305.54794,
+    "ast_hash": "f5a9b6fdf56f4836c9a0cf064fad2656",
+    "semantic_hash": "f5a9b6fdf56f4836c9a0cf064fad2656"
+  },
+  "source_materials/Notas personales/afirmaciones.txt": {
+    "mtime": 1782913305.434695,
+    "ast_hash": "143028058d7e08a0d9ec4c56fd5c021c",
+    "semantic_hash": "143028058d7e08a0d9ec4c56fd5c021c"
+  },
+  "source_materials/Notas personales/ai automation.txt": {
+    "mtime": 1782913305.336601,
+    "ast_hash": "244c08aa418f41ccf7c311966c29f98c",
+    "semantic_hash": "244c08aa418f41ccf7c311966c29f98c"
+  },
+  "source_materials/Notas personales/conversaciones cruciales.txt": {
+    "mtime": 1782913305.5696177,
+    "ast_hash": "8ea00cadd1c2f895d00b90509f7aa573",
+    "semantic_hash": "8ea00cadd1c2f895d00b90509f7aa573"
+  },
+  "source_materials/Notas personales/crear historia con el Retex de un a\u00f1o en el grupo .txt": {
+    "mtime": 1782913305.5187943,
+    "ast_hash": "26798376213f8c8827d0e2834989b869",
+    "semantic_hash": "26798376213f8c8827d0e2834989b869"
+  },
+  "source_materials/Notas personales/finance python YouTube.txt": {
+    "mtime": 1782913305.5813558,
+    "ast_hash": "9bfc73b3bb05ecf756f0122e1e8d0c23",
+    "semantic_hash": "9bfc73b3bb05ecf756f0122e1e8d0c23"
+  },
+  "source_materials/Notas personales/juego finanzas personales.txt": {
+    "mtime": 1782913305.3507142,
+    "ast_hash": "5a808ea3d0af1a5fe9b62bf4d69a57ff",
+    "semantic_hash": "5a808ea3d0af1a5fe9b62bf4d69a57ff"
+  },
+  "source_materials/Notas personales/learn to action.txt": {
+    "mtime": 1782913305.543913,
+    "ast_hash": "148ff260dbdd28fed12bcb4f0121d5b2",
+    "semantic_hash": "148ff260dbdd28fed12bcb4f0121d5b2"
+  },
+  "source_materials/Notas personales/leverage accountability knowledge.txt": {
+    "mtime": 1782913305.4530177,
+    "ast_hash": "49bb67b896d89146f50cb4579a74ba29",
+    "semantic_hash": "49bb67b896d89146f50cb4579a74ba29"
+  },
+  "source_materials/Notas personales/libros.txt": {
+    "mtime": 1782913305.3858488,
+    "ast_hash": "515667c7b54b52a3ea02a92d7c234b76",
+    "semantic_hash": "515667c7b54b52a3ea02a92d7c234b76"
+  },
+  "source_materials/Notas personales/mastermind.txt": {
+    "mtime": 1782913305.4927309,
+    "ast_hash": "2f6a3a69c2df6af65294e532e0bc53b5",
+    "semantic_hash": "2f6a3a69c2df6af65294e532e0bc53b5"
+  },
+  "source_materials/Notas personales/notas libros.txt": {
+    "mtime": 1782913305.415323,
+    "ast_hash": "9c6595c91841c81983ba9310c0972c3b",
+    "semantic_hash": "9c6595c91841c81983ba9310c0972c3b"
+  },
+  "source_materials/Notas personales/pensamientos.txt": {
+    "mtime": 1782913305.3716533,
+    "ast_hash": "7a9dad7bf36081c39d8d960e8d9da002",
+    "semantic_hash": "7a9dad7bf36081c39d8d960e8d9da002"
+  },
+  "source_materials/Notas personales/pitch.txt": {
+    "mtime": 1782913305.5033808,
+    "ast_hash": "e6380562130f2182c4e44e63bf86cb61",
+    "semantic_hash": "e6380562130f2182c4e44e63bf86cb61"
+  },
+  "source_materials/Notas personales/plan salida y creaci\u00f3n empresa.txt": {
+    "mtime": 1782913305.2660456,
+    "ast_hash": "745f91c7f345975d4f5a8dd89791f09d",
+    "semantic_hash": "745f91c7f345975d4f5a8dd89791f09d"
+  },
+  "source_materials/Notas personales/preparando python kickoff.txt": {
+    "mtime": 1782913305.3636024,
+    "ast_hash": "29fa6a9858c03812dde6fed5b8bac9b3",
+    "semantic_hash": "29fa6a9858c03812dde6fed5b8bac9b3"
+  },
+  "source_materials/Notas personales/recorder reciews.txt": {
+    "mtime": 1782913305.42843,
+    "ast_hash": "a065f3b8cc7163dbdb37c6f7d115fa15",
+    "semantic_hash": "a065f3b8cc7163dbdb37c6f7d115fa15"
+  },
+  "source_materials/Notas personales/retex ai and python training.txt": {
+    "mtime": 1782913305.4013593,
+    "ast_hash": "a53c1a67f8d34ee0421308a4c26090cd",
+    "semantic_hash": "a53c1a67f8d34ee0421308a4c26090cd"
+  },
+  "source_materials/Notas personales/siempre es hoy.txt": {
+    "mtime": 1782913305.2971067,
+    "ast_hash": "6cb693e5b2817ce7d55c643d9f288050",
+    "semantic_hash": "6cb693e5b2817ce7d55c643d9f288050"
+  },
+  "source_materials/Notas personales/stoicism of the 21th century.txt": {
+    "mtime": 1782913305.3075328,
+    "ast_hash": "76ecaba04654ecaeb15292acf37e382e",
+    "semantic_hash": "76ecaba04654ecaeb15292acf37e382e"
+  },
+  "source_materials/Notas personales/vivatech.txt": {
+    "mtime": 1782913305.5300796,
+    "ast_hash": "8f2cab11ebf5c4e23de6d4f470b0f91c",
+    "semantic_hash": "8f2cab11ebf5c4e23de6d4f470b0f91c"
+  },
+  "source_materials/Predictive Industrial Intelligence_ Leveraging Bayesian Networks for Risk Mitigation and Cost Optimization.md": {
+    "mtime": 1783084785.0970545,
+    "ast_hash": "309184f4403ae93c44b7b882221605c6",
+    "semantic_hash": "309184f4403ae93c44b7b882221605c6"
+  },
+  "source_materials/Strategic Framework_ Transitioning from Traditional to Agile Project Management through Invariant-Based Maturity Models.md": {
+    "mtime": 1783084750.0969794,
+    "ast_hash": "43af2af09351c7cf867d39d8293af4ce",
+    "semantic_hash": "43af2af09351c7cf867d39d8293af4ce"
+  },
+  "source_materials/The Volatility Trap_ A Learner's Guide to Leveraged ETFs and Daily Rebalancing.md": {
+    "mtime": 1783084799.9488661,
+    "ast_hash": "6f3e27e3c89cdad50a849744bd32e226",
+    "semantic_hash": "6f3e27e3c89cdad50a849744bd32e226"
+  },
+  "source_materials/gemini-code-1783084064268.md": {
+    "mtime": 1783084064.9642627,
+    "ast_hash": "a4d926f06ab584f373077c796464169e",
+    "semantic_hash": "a4d926f06ab584f373077c796464169e"
+  },
+  "source_materials/gemini-code-1783084066828.md": {
+    "mtime": 1783084067.058784,
+    "ast_hash": "3d5eef48c7ab7925707f2f961e86de88",
+    "semantic_hash": "3d5eef48c7ab7925707f2f961e86de88"
+  },
+  "source_materials/gemini-code-1783084068710.md": {
+    "mtime": 1783084068.9036455,
+    "ast_hash": "1a2ed7c031e6f64adf35ce4b5beb5eeb",
+    "semantic_hash": "1a2ed7c031e6f64adf35ce4b5beb5eeb"
+  },
+  "source_materials/gemini-code-1783084070215.md": {
+    "mtime": 1783084070.4113767,
+    "ast_hash": "77f6dd90c4a616dcb1b749943d82cc1c",
+    "semantic_hash": "77f6dd90c4a616dcb1b749943d82cc1c"
+  },
+  "source_materials/notas_libros/Antifragile_ Things that Gain from Disorder.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "42a47b4bda8a71abb509a2cac87c3ade",
+    "semantic_hash": "42a47b4bda8a71abb509a2cac87c3ade"
+  },
+  "source_materials/notas_libros/Atomic Habits_ The life-changing million-copy #1 bestseller.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "eafbae4b78719b10b0c8960aaa3f4e67",
+    "semantic_hash": "eafbae4b78719b10b0c8960aaa3f4e67"
+  },
+  "source_materials/notas_libros/Attitude Is Your Superpower_ How to Create Incredible Life-Changing Success.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "6213e95f457e6a8ac9465a49e289b1e7",
+    "semantic_hash": "6213e95f457e6a8ac9465a49e289b1e7"
+  },
+  "source_materials/notas_libros/Book Yourself Solid_ The Fastest, Easiest, and Most Reliable System for Getting More Clients Than You Can Handle Even if You Hate Marketing and Selling.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "c4b65baa34925a2e95bee318d8861a59",
+    "semantic_hash": "c4b65baa34925a2e95bee318d8861a59"
+  },
+  "source_materials/notas_libros/CARTAS DE UN ESTOICO (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "434c2419bdc83ba995a6d772e12dd015",
+    "semantic_hash": "434c2419bdc83ba995a6d772e12dd015"
+  },
+  "source_materials/notas_libros/Control.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "e79270cfbec5fbd6d4c46cd070c11d9b",
+    "semantic_hash": "e79270cfbec5fbd6d4c46cd070c11d9b"
+  },
+  "source_materials/notas_libros/Control_ La gu\u00eda radical para dominar tu vida, tu futuro y tu riqueza (Spanish Edition).md": {
+    "mtime": 1782397476.0,
+    "ast_hash": "00cdb4d5ea3257206daf90ae8d8ccbec",
+    "semantic_hash": "00cdb4d5ea3257206daf90ae8d8ccbec"
+  },
+  "source_materials/notas_libros/Conversaciones Cruciales - Tercera Edici\u00f3n revisada_ Nuevas claves para gestionar con \u00e9xito situaciones cr\u00edticas (Gesti\u00f3n del conocimiento) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "2db35258e92456d8df7f3300a083e377",
+    "semantic_hash": "2db35258e92456d8df7f3300a083e377"
+  },
+  "source_materials/notas_libros/C\u00f3mo ser un estoico_ Utilizar la filosof\u00eda antigua para vivir una vida moderna (Ariel) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "34849b3e029180e95c1c91f212aeff7c",
+    "semantic_hash": "34849b3e029180e95c1c91f212aeff7c"
+  },
+  "source_materials/notas_libros/Ego Is the Enemy.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "ab4f4d4002f9bfcf1c3ea2a6b7246a3f",
+    "semantic_hash": "ab4f4d4002f9bfcf1c3ea2a6b7246a3f"
+  },
+  "source_materials/notas_libros/Ego is the Enemy_ The Fight to Master Our Greatest Opponent (The Way, the Enemy and the Key).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "d0bb36e2bbd84a9a4faa1ebf5e99c868",
+    "semantic_hash": "d0bb36e2bbd84a9a4faa1ebf5e99c868"
+  },
+  "source_materials/notas_libros/El problema de los tres cuerpos (Trilog\u00eda de los Tres Cuerpos 1) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "451aa29b4aa9c3a945c5b3d6b534b0c9",
+    "semantic_hash": "451aa29b4aa9c3a945c5b3d6b534b0c9"
+  },
+  "source_materials/notas_libros/Get the Life You Want_ A Proven NLP Self-Help Guide to Mastering Your Mind and Habits.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "659531473d75561d866b62ea6ebb739a",
+    "semantic_hash": "659531473d75561d866b62ea6ebb739a"
+  },
+  "source_materials/notas_libros/Hook Point.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "1a9a6b9937b62bde29f442c5e12bbb55",
+    "semantic_hash": "1a9a6b9937b62bde29f442c5e12bbb55"
+  },
+  "source_materials/notas_libros/Hook Point_ How to Stand Out in a 3-Second World.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "f7dde560846062d6149c3801c0bab59b",
+    "semantic_hash": "f7dde560846062d6149c3801c0bab59b"
+  },
+  "source_materials/notas_libros/How to Talk to Anyone_ An Invaluable Self-Help Guide from the Internationally Bestselling Author Leil Lowndes.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "f1ade1a66ddfe1241efa277850b12133",
+    "semantic_hash": "f1ade1a66ddfe1241efa277850b12133"
+  },
+  "source_materials/notas_libros/Influence, New and Expanded_ The Essential Guide to the Psychology of Influence and Persuasion in Everyday Life.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "0d5ac146b7afb26c5292387ef0bcfc0e",
+    "semantic_hash": "0d5ac146b7afb26c5292387ef0bcfc0e"
+  },
+  "source_materials/notas_libros/La Biolog\u00eda De La Creencia.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "eae1f176f32b625dc87e91916e5e006f",
+    "semantic_hash": "eae1f176f32b625dc87e91916e5e006f"
+  },
+  "source_materials/notas_libros/La biolog\u00eda de la creencia (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "cc47291cabb77a1efb8e6f3d3052a1b5",
+    "semantic_hash": "cc47291cabb77a1efb8e6f3d3052a1b5"
+  },
+  "source_materials/notas_libros/La historia interminable (Colecci\u00f3n Alfaguara Cl\u00e1sicos) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "4a4974156ae6c1f9cb79c8d0ebabc369",
+    "semantic_hash": "4a4974156ae6c1f9cb79c8d0ebabc369"
+  },
+  "source_materials/notas_libros/La luna es una cruel amante (Solaris ficci\u00f3n n\u00ba 41) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "5c74f93863b05bcbd4b13c9423882aac",
+    "semantic_hash": "5c74f93863b05bcbd4b13c9423882aac"
+  },
+  "source_materials/notas_libros/Las Meditaciones de Marco Aurelio_ Filosof\u00eda Romana (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "83a5976f168db2fd2bda787315cb0bb3",
+    "semantic_hash": "83a5976f168db2fd2bda787315cb0bb3"
+  },
+  "source_materials/notas_libros/Los impostores (Colecci\u00f3n Popular) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "f1c8dc6b19441adb55daf58a8c0737c0",
+    "semantic_hash": "f1c8dc6b19441adb55daf58a8c0737c0"
+  },
+  "source_materials/notas_libros/MANUAL DE VIDA (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "d8d58d177573cc036d78468f464f7ffe",
+    "semantic_hash": "d8d58d177573cc036d78468f464f7ffe"
+  },
+  "source_materials/notas_libros/Manual De Estoicismo.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "f0a5d70b6f2166e6ebd3fafb7513df48",
+    "semantic_hash": "f0a5d70b6f2166e6ebd3fafb7513df48"
+  },
+  "source_materials/notas_libros/Manual de estoicismo (Spanish Edition).md": {
+    "mtime": 1782397426.0,
+    "ast_hash": "3d851262144f3d1f9a2faa5440335b97",
+    "semantic_hash": "3d851262144f3d1f9a2faa5440335b97"
+  },
+  "source_materials/notas_libros/Momo (Colecci\u00f3n Alfaguara Cl\u00e1sicos) (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "8d43b4b6f5f43cce667c64294aa27fb7",
+    "semantic_hash": "8d43b4b6f5f43cce667c64294aa27fb7"
+  },
+  "source_materials/notas_libros/Money Making Mindset_ Discover the Secrets to Business Mentality and Be Determined, Disciplined, and Daring (The Perfect Business Guides).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "33acc7f12b9579541b11f24a468bc33c",
+    "semantic_hash": "33acc7f12b9579541b11f24a468bc33c"
+  },
+  "source_materials/notas_libros/Never Split the Difference_ Negotiating As If Your Life Depended On It\u2014Unlock Your Persuasion Potential in Professional and Personal Life.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "c359846286d7db893574c2333e2e9936",
+    "semantic_hash": "c359846286d7db893574c2333e2e9936"
+  },
+  "source_materials/notas_libros/Nexus_ The Sunday Times bestselling history about humans, technology and AI from the author of Sapiens.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "f900e0a41a3a194b76503b6420f9b88b",
+    "semantic_hash": "f900e0a41a3a194b76503b6420f9b88b"
+  },
+  "source_materials/notas_libros/Piensa como un monje_ Entrena tu mente para la paz interior y consigue una vida plena (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "05f231dcb8e753cd2c9f024ccd57503c",
+    "semantic_hash": "05f231dcb8e753cd2c9f024ccd57503c"
+  },
+  "source_materials/notas_libros/Ready Player Two (Spanish Edition).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "7e30da6dd82fc51f803044991e737b47",
+    "semantic_hash": "7e30da6dd82fc51f803044991e737b47"
+  },
+  "source_materials/notas_libros/Ready Player Two.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "c50953155f485145a824351c367fb913",
+    "semantic_hash": "c50953155f485145a824351c367fb913"
+  },
+  "source_materials/notas_libros/Same as Ever_ A Guide to What Never Changes.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "2f825838f815fd99194e6e746f027a6a",
+    "semantic_hash": "2f825838f815fd99194e6e746f027a6a"
+  },
+  "source_materials/notas_libros/Show Your Work!_ 10 Ways to Share Your Creativity and Get Discovered (Austin Kleon).md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "315e4561832858d1597a27128ef1474e",
+    "semantic_hash": "315e4561832858d1597a27128ef1474e"
+  },
+  "source_materials/notas_libros/Superforecasting_ The Art and Science of Prediction.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "0bad1f36501f77cd8d409a8b781fe2da",
+    "semantic_hash": "0bad1f36501f77cd8d409a8b781fe2da"
+  },
+  "source_materials/notas_libros/The Almanack of Naval Ravikant_ A Guide to Wealth and Happiness.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "826053c49e8b5fc28205fb4bf91af692",
+    "semantic_hash": "826053c49e8b5fc28205fb4bf91af692"
+  },
+  "source_materials/notas_libros/The Art of Spending Money_ Simple Choices for a Richer Life.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "907b8cfd58748c1b73b6c392dc54559e",
+    "semantic_hash": "907b8cfd58748c1b73b6c392dc54559e"
+  },
+  "source_materials/notas_libros/The Digital Transformation Roadmap_ Rebuild Your Organization for Continuous Change.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "965f39481aba39db23e9d43e497fca38",
+    "semantic_hash": "965f39481aba39db23e9d43e497fca38"
+  },
+  "source_materials/notas_libros/The Lean Startup_ How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "bcdf09493f7050cb01dac193f2464db0",
+    "semantic_hash": "bcdf09493f7050cb01dac193f2464db0"
+  },
+  "source_materials/notas_libros/The Little Book of Stoicism_ Timeless Wisdom to Gain Resilience, Confidence, and Calmness.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "72da87d24a968c04c26403f26d55e0a6",
+    "semantic_hash": "72da87d24a968c04c26403f26d55e0a6"
+  },
+  "source_materials/notas_libros/The Miracle Morning (Updated and Expanded Edition)_ The 6 Habits That Will Transform Your Life Before 8AM.md": {
+    "mtime": 1782397466.0,
+    "ast_hash": "788275d83d32f5fda5b835015695b5f2",
+    "semantic_hash": "788275d83d32f5fda5b835015695b5f2"
+  },
+  "source_materials/notas_libros/The Miracle Morning.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "881be8e59529075bde2db33558a175ce",
+    "semantic_hash": "881be8e59529075bde2db33558a175ce"
+  },
+  "source_materials/notas_libros/The Obstacle is the Way_ 10th Anniversary Edition_ The Timeless Art of Turning Trials into Triumph.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "d4f8b0cc3676121e3c8682cf4864137f",
+    "semantic_hash": "d4f8b0cc3676121e3c8682cf4864137f"
+  },
+  "source_materials/notas_libros/The Personal MBA 10th Anniversary Edition.md": {
+    "mtime": 1782397466.0,
+    "ast_hash": "5802f9df3daeb22d519e90afbdf2767a",
+    "semantic_hash": "5802f9df3daeb22d519e90afbdf2767a"
+  },
+  "source_materials/notas_libros/The Power of Now.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "7a5d44123d358e2e1ea61de8c6c763ff",
+    "semantic_hash": "7a5d44123d358e2e1ea61de8c6c763ff"
+  },
+  "source_materials/notas_libros/The Power of Now_ A Guide to Spiritual Enlightenment.md": {
+    "mtime": 1782397418.0,
+    "ast_hash": "594ff4948ed83a714f0271ab4b0592a2",
+    "semantic_hash": "594ff4948ed83a714f0271ab4b0592a2"
+  },
+  "source_materials/notas_libros/The Psychology of Money_ Timeless lessons on wealth, greed, and happiness.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "c0ec496856a1adc4350cbc650c13db29",
+    "semantic_hash": "c0ec496856a1adc4350cbc650c13db29"
+  },
+  "source_materials/notas_libros/The Science of Storytelling.md": {
+    "mtime": 1782392376.0,
+    "ast_hash": "ba7f34d7b42f693e484bb078442ad9b8",
+    "semantic_hash": "ba7f34d7b42f693e484bb078442ad9b8"
+  },
+  "source_materials/notas_libros/The Science of Storytelling_ Why Stories Make Us Human, and How To Tell Them Better.md": {
+    "mtime": 1782397426.0,
+    "ast_hash": "bde919c2865716942ae65007e9466837",
+    "semantic_hash": "bde919c2865716942ae65007e9466837"
+  },
+  "source_materials/notas_libros/Trillion Dollar Coach_ The Leadership Handbook of Silicon Valley's Bill Campbell.md": {
+    "mtime": 1782397478.0,
+    "ast_hash": "6d671bbf01a5a81036041c55348efd8d",
+    "semantic_hash": "6d671bbf01a5a81036041c55348efd8d"
+  },
+  "source_materials/thesis Felipe Sanchez Garzon.md": {
+    "mtime": 1783085023.4791842,
+    "ast_hash": "272551da7b1ac9a5734299a445d1a0fc",
+    "semantic_hash": "272551da7b1ac9a5734299a445d1a0fc"
+  }
+}

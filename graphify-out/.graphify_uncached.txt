@@ -1,0 +1,113 @@
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\0_Home.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Bayesian Networks.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Cognitive Preservation.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Invariant-Based Maturity Model (IB2M).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Kraljic Matrix.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Multi-Agent Orchestration Principles.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Organizational Ambidexterity and Agilification.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Small AI vs Big AI.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Synthetic Nodes.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\1_Core_Concepts\Volatility Decay.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\2_Past_Research\Bayesian Cost Overrun Prediction.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\2_Past_Research\Green Procurement Kraljic Study.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\2_Past_Research\Leveraged ETF Research.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\2_Past_Research\Multi-Agent Content System (agente-contenido).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\2_Past_Research\PhD Thesis - PMMM and Causal Prediction.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\2_Past_Research\Traditional to Agile Transition Research.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\3_AI_Modernization_Hypotheses\Hypothesis - AI-Augmented Investing Simulator.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\3_AI_Modernization_Hypotheses\Hypothesis - Agentic Project Management.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\3_AI_Modernization_Hypotheses\Hypothesis - Bayesian Networks plus LLMs.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\3_AI_Modernization_Hypotheses\Hypothesis - Dynamic Supply Chain Resilience.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\4_System_Architectures\Architecture - Agentic PM Control Tower.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\4_System_Architectures\Architecture - Dynamic Knowledge Graph Layer.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\4_System_Architectures\Architecture - Investing Simulation Lab.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\4_System_Architectures\Architecture - Neuro-Symbolic Causal Engine.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\5_Actionable_Projects\Project 1 - LLM-Augmented Bayesian Risk Copilot.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\5_Actionable_Projects\Project 2 - Agentic PM Control Tower MVP.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\5_Actionable_Projects\Project 3 - Leveraged ETF AI Simulator.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Felipe Sanchez Garzon Content main.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Foundation Compendium_ Navigating the Shift from Traditional to Agile Project Management.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Intellectual Architecture and System Optimization_ The Work of Felipe Sanchez Garzon.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\Ai ideas.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\France expat money gamification.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\Meditaciones para entrenar a mi mente humana y mi .txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\YouTube- Stoic AI channel.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\afirmaciones.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\ai automation.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\conversaciones cruciales.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\crear historia con el Retex de un año en el grupo .txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\finance python YouTube.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\juego finanzas personales.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\learn to action.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\leverage accountability knowledge.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\libros.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\mastermind.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\notas libros.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\pensamientos.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\pitch.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\plan salida y creación empresa.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\preparando python kickoff.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\recorder reciews.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\retex ai and python training.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\siempre es hoy.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\stoicism of the 21th century.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Notas personales\vivatech.txt
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Predictive Industrial Intelligence_ Leveraging Bayesian Networks for Risk Mitigation and Cost Optimization.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\Strategic Framework_ Transitioning from Traditional to Agile Project Management through Invariant-Based Maturity Models.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\The Volatility Trap_ A Learner's Guide to Leveraged ETFs and Daily Rebalancing.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\gemini-code-1783084064268.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\gemini-code-1783084066828.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\gemini-code-1783084068710.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\gemini-code-1783084070215.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Antifragile_ Things that Gain from Disorder.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Atomic Habits_ The life-changing million-copy #1 bestseller.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Attitude Is Your Superpower_ How to Create Incredible Life-Changing Success.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Book Yourself Solid_ The Fastest, Easiest, and Most Reliable System for Getting More Clients Than You Can Handle Even if You Hate Marketing and Selling.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\CARTAS DE UN ESTOICO (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Control.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Control_ La guía radical para dominar tu vida, tu futuro y tu riqueza (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Conversaciones Cruciales - Tercera Edición revisada_ Nuevas claves para gestionar con éxito situaciones críticas (Gestión del conocimiento) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Cómo ser un estoico_ Utilizar la filosofía antigua para vivir una vida moderna (Ariel) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Ego Is the Enemy.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Ego is the Enemy_ The Fight to Master Our Greatest Opponent (The Way, the Enemy and the Key).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\El problema de los tres cuerpos (Trilogía de los Tres Cuerpos 1) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Get the Life You Want_ A Proven NLP Self-Help Guide to Mastering Your Mind and Habits.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Hook Point.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Hook Point_ How to Stand Out in a 3-Second World.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\How to Talk to Anyone_ An Invaluable Self-Help Guide from the Internationally Bestselling Author Leil Lowndes.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Influence, New and Expanded_ The Essential Guide to the Psychology of Influence and Persuasion in Everyday Life.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\La Biología De La Creencia.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\La biología de la creencia (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\La historia interminable (Colección Alfaguara Clásicos) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\La luna es una cruel amante (Solaris ficción nº 41) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Las Meditaciones de Marco Aurelio_ Filosofía Romana (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Los impostores (Colección Popular) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\MANUAL DE VIDA (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Manual De Estoicismo.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Manual de estoicismo (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Momo (Colección Alfaguara Clásicos) (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Money Making Mindset_ Discover the Secrets to Business Mentality and Be Determined, Disciplined, and Daring (The Perfect Business Guides).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Never Split the Difference_ Negotiating As If Your Life Depended On It—Unlock Your Persuasion Potential in Professional and Personal Life.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Nexus_ The Sunday Times bestselling history about humans, technology and AI from the author of Sapiens.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Piensa como un monje_ Entrena tu mente para la paz interior y consigue una vida plena (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Ready Player Two (Spanish Edition).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Ready Player Two.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Same as Ever_ A Guide to What Never Changes.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Show Your Work!_ 10 Ways to Share Your Creativity and Get Discovered (Austin Kleon).md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Superforecasting_ The Art and Science of Prediction.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Almanack of Naval Ravikant_ A Guide to Wealth and Happiness.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Art of Spending Money_ Simple Choices for a Richer Life.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Digital Transformation Roadmap_ Rebuild Your Organization for Continuous Change.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Lean Startup_ How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Little Book of Stoicism_ Timeless Wisdom to Gain Resilience, Confidence, and Calmness.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Miracle Morning (Updated and Expanded Edition)_ The 6 Habits That Will Transform Your Life Before 8AM.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Miracle Morning.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Obstacle is the Way_ 10th Anniversary Edition_ The Timeless Art of Turning Trials into Triumph.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Personal MBA 10th Anniversary Edition.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Power of Now.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Power of Now_ A Guide to Spiritual Enlightenment.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Psychology of Money_ Timeless lessons on wealth, greed, and happiness.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Science of Storytelling.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\The Science of Storytelling_ Why Stories Make Us Human, and How To Tell Them Better.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\notas_libros\Trillion Dollar Coach_ The Leadership Handbook of Silicon Valley's Bill Campbell.md
+C:\Users\fesan\OneDrive\Documentos\Thesis Brain\source_materials\thesis Felipe Sanchez Garzon.md
